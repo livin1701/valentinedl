@@ -45,8 +45,6 @@ button {
     background: #ff1744;
     color: white;
     position: absolute;
-    left: 55%;
-    top: 3470px;
 }
 
 /* Floating hearts */
@@ -102,4 +100,5 @@ body {
 .section {
     scroll-snap-align: start;
 }
+
 
